@@ -1,2 +1,1 @@
-# Linear_Regression_Advertising
-LRA
+# Advertising-Linear-regression
